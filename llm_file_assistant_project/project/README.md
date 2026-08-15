@@ -1,4 +1,4 @@
-# LLM File Assistant for Resumes
+# LLM File Assistant for Resumes for project
 
 A small demo project that shows how to expose file-system operations as
 **tools** an LLM can call (function calling / tool use), so a user can ask
